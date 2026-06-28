@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR1a0094/krp/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋啓蒙意見後夫易廣大悉備者也朱子易學啓䝉發前人之未發者多矣今觀苑洛子之所著亦有以發朱子之未發者是書也命梓行之者大巡周公序之者大司徒韓公校正之者節推東公而梓之者滄也滄世傳其易亦嘗藉是以成名矣熟讀之餘不能不欣動而有所愛慕焉故樂為之梓且述其意以識嵗月云正德甲戌孟春既望平陽府同知古檀李滄書
+  hash: sha256:52f3310d5267feb59f7891abb2e4bc4c5a06fdfb67d58313fe96a81f98328ea5
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR1a0094_WYG_005-1a, image: WYG0030/WYG0030-0192c.png}
+metadata:
+  title: 啟蒙意見
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 21:57:29.298052'
+  juan_title: 跋啟蒙意見後李滄
+  source:
+    repository: kanripo
+    path: KR1a0094/KR1a0094_005.txt
+hash: sha256:406d8c0c036c64e56edac1b3966126c3d0026caa64b0ef645af96d6acaa7a6aa
