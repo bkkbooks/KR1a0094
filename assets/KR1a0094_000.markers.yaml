@@ -32,7 +32,6 @@ markers:
       ', id: KR1a0094_krp_000-bkkkrnewl4}
   - {type: line-break, offset: 25, content: '', id: KR1a0094_WYG_000-1a05}
   - {type: indent, offset: 25, content: 　　　　, id: KR1a0094_krp_000-bkkind5}
-  - {type: substitution, offset: 32, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4493}}
   - {type: 'kr:newline', offset: 42, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl5}
@@ -43,8 +42,6 @@ markers:
       ', id: KR1a0094_krp_000-bkkkrnewl6}
   - {type: line-break, offset: 59, content: '', id: KR1a0094_WYG_000-1a07}
   - {type: indent, offset: 59, content: 　　　　, id: KR1a0094_krp_000-bkkind7}
-  - {type: substitution, offset: 64, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
-  - {type: substitution, offset: 70, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
   - {type: 'kr:newline', offset: 76, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl7}
@@ -157,13 +154,10 @@ markers:
 
       ', id: KR1a0094_krp_000-bkkkrnewl27}
   - {type: line-break, offset: 335, content: '', id: KR1a0094_WYG_000-3a06}
-  - {type: substitution, offset: 340, original: 盪, replacement: 蕩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0674}}
-  - {type: substitution, offset: 346, original: 㣲, replacement: 微, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3560}}
   - {type: 'kr:newline', offset: 356, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl28}
   - {type: line-break, offset: 356, content: '', id: KR1a0094_WYG_000-3a07}
-  - {type: substitution, offset: 357, original: 盪, replacement: 蕩, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0674}}
   - {type: 'kr:newline', offset: 377, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl29}
@@ -192,17 +186,14 @@ markers:
 
       ', id: KR1a0094_krp_000-bkkkrnewl35}
   - {type: line-break, offset: 482, content: '', id: KR1a0094_WYG_000-3b05}
-  - {type: substitution, offset: 486, original: 温, replacement: 溫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4515}}
   - {type: 'kr:newline', offset: 503, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl36}
   - {type: line-break, offset: 503, content: '', id: KR1a0094_WYG_000-3b06}
-  - {type: substitution, offset: 507, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
   - {type: 'kr:newline', offset: 524, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl37}
   - {type: line-break, offset: 524, content: '', id: KR1a0094_WYG_000-3b07}
-  - {type: substitution, offset: 524, original: 増, replacement: 增, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4486}}
   - {type: 'kr:newline', offset: 545, content: '
 
       ', id: KR1a0094_krp_000-bkkkrnewl38}
@@ -211,4 +202,4 @@ markers:
 
       ', id: KR1a0094_krp_000-bkkkrnewl39}
   back: []
-hash: sha256:325ca85252254fa2ed4c93975ec78c9f4c1b6e0d74daec1b197892118ad56a8a
+hash: sha256:5a7fc55e4aaecfa67bbf0c725ad222ff66392f9a8210dd086095049391fbd081
